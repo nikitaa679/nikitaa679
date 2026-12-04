@@ -60,7 +60,7 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
-      <p><a href="https://india-fake-news-detector.vercel.app"><b>Live demo →</b></a> · <sub>built with <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
+      <p><a href="https://india-fake-news-detector.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
     </td>
   </tr>
   <tr>
@@ -72,7 +72,7 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
         <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
       </p>
-      <p><a href="https://resume-studio-flame.vercel.app"><b>Live demo →</b></a> · <sub>built with <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
+      <p><a href="https://resume-studio-flame.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
     </td>
     <td width="50%" valign="top"></td>
   </tr>
