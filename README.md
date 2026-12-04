@@ -101,8 +101,8 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikitaa679/nikitaa679/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/nikitaa679/nikitaa679/output/snake-light.svg" alt="Contribution graph animation" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
+    <img src="profile-3d-contrib/profile-season-animate.svg" alt="3D contribution chart" width="100%" />
   </picture>
 </p>
 
