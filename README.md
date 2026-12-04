@@ -54,7 +54,7 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       <p><a href="https://github.com/nikitaa679/60-days-challenge#progress"><b>Follow progress →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Rugved3012/india-fake-news-detector">India Fake News Detector</a></h3>
+      <h3><a href="https://github.com/nikitaa679/india-fake-news-detector">India Fake News Detector</a></h3>
       <p>Classifies Indian news headlines as real or fake, trained on ~50,000 headlines (IFND), then stress-tested on unseen news sites and US-vs-India transfer. Says "unsure" instead of guessing.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
@@ -67,7 +67,7 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Rugved3012/resume-studio">Resume Studio</a></h3>
+      <h3><a href="https://github.com/nikitaa679/resume-studio">Resume Studio</a></h3>
       <p>Resume builder with a live paginated preview, five templates and an AI co-pilot for ATS scoring, job-description matching and bullet rewriting. Exports vector PDF and DOCX.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
