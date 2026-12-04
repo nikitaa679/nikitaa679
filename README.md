@@ -7,6 +7,7 @@
   <a href="https://x.com/nikitaa_3011"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://github.com/nikitaa679"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/nikitaa679/60-days-challenge"><img src="https://img.shields.io/badge/60_Days_of_ML-Duo_run_with_Rugved-a371f7?style=for-the-badge" alt="60 Days of ML duo run" /></a>
+  <a href="https://rugved-nikita.vercel.app"><img src="https://img.shields.io/badge/Our_projects-rugved--nikita.vercel.app-a371f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Our projects" /></a>
 </p>
 
 ## About me
