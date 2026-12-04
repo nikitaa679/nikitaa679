@@ -4,17 +4,38 @@
 
 <p align="center">
   <a href="https://github.com/nikitaa679"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/nikitaa679/60-days-challenge"><img src="https://img.shields.io/badge/60_Days_of_ML-In_progress-a371f7?style=for-the-badge" alt="60 Days of ML" /></a>
+  <a href="https://github.com/nikitaa679/60-days-challenge"><img src="https://img.shields.io/badge/60_Days_of_ML-Duo_run_with_Rugved-a371f7?style=for-the-badge" alt="60 Days of ML duo run" /></a>
 </p>
 
 ## About me
 
 I'm an AI and machine learning developer who learns by building. I like taking raw data, turning it into models that work, and shipping them as tools people can actually use.
 
-- **Now:** working through [60 Days of ML](https://github.com/nikitaa679/60-days-challenge), one focused project a day, from NumPy to PyTorch.
+- **Now:** working through [60 Days of ML](https://github.com/nikitaa679/60-days-challenge) side by side with [@Rugved3012](https://github.com/Rugved3012): same plan, one focused project a day, from NumPy to PyTorch.
 - **Learning:** deep learning, neural network internals and model evaluation.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and building end-to-end ML projects.
+
+## 60 Days of ML: duo run
+
+Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each build every project ourselves, and keep each other accountable.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/nikitaa679/60-days-challenge">Nikita's log</a></h3>
+      <a href="https://github.com/nikitaa679"><img src="https://github.com/nikitaa679.png" width="72" style="border-radius:50%" alt="nikitaa679" /></a><br/><br/>
+      <img src="https://img.shields.io/github/last-commit/nikitaa679/60-days-challenge?style=flat-square&label=last%20update&color=f778ba" alt="Last update" /><br/>
+      <a href="https://github.com/nikitaa679/60-days-challenge#progress"><b>See progress →</b></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/Rugved3012/60-days-of-ml">Rugved's log</a></h3>
+      <a href="https://github.com/Rugved3012"><img src="https://github.com/Rugved3012.png" width="72" style="border-radius:50%" alt="Rugved3012" /></a><br/><br/>
+      <img src="https://img.shields.io/github/last-commit/Rugved3012/60-days-of-ml?style=flat-square&label=last%20update&color=58a6ff" alt="Last update" /><br/>
+      <a href="https://github.com/Rugved3012/60-days-of-ml#progress"><b>See progress →</b></a>
+    </td>
+  </tr>
+</table>
 
 ## Featured projects
 
