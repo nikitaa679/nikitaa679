@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Nikita — AI / Machine Learning Developer" width="100%" />
+  <img src="assets/banner.svg" alt="Nikita Kaner — AI / Machine Learning Developer" width="100%" />
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/nikita-kaner-5535a22a2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/nikitaa679"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/nikitaa679/60-days-challenge"><img src="https://img.shields.io/badge/60_Days_of_ML-Duo_run_with_Rugved-a371f7?style=for-the-badge" alt="60 Days of ML duo run" /></a>
 </p>

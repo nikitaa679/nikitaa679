@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Nikita — AI / Machine Learning Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Nikita Kaner — AI / Machine Learning Developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1020"/>
@@ -59,7 +59,7 @@
     <!-- Text -->
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
       <text x="72" y="98" fill="#8b949e" font-size="20" font-weight="600" letter-spacing="4">HI, I'M</text>
-      <text x="70" y="160" fill="#f0f6fc" font-size="60" font-weight="700" letter-spacing="-1">Nikita</text>
+      <text x="70" y="160" fill="#f0f6fc" font-size="60" font-weight="700" letter-spacing="-1">Nikita Kaner</text>
       <rect x="72" y="182" width="88" height="4" rx="2" fill="url(#accent)"/>
       <text x="72" y="226" fill="#c9d1d9" font-size="26" font-weight="500">AI / Machine Learning Developer</text>
       <text x="72" y="264" fill="#8b949e" font-size="18">Deep learning · Data science · Building one ML project a day</text>
