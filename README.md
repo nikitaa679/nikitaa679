@@ -7,7 +7,7 @@
   <a href="https://x.com/nikitaa_3011"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://github.com/nikitaa679"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/nikitaa679/60-days-challenge"><img src="https://img.shields.io/badge/60_Days_of_ML-Duo_run_with_Rugved-a371f7?style=for-the-badge" alt="60 Days of ML duo run" /></a>
-  <a href="https://rugved-nikita.vercel.app"><img src="https://img.shields.io/badge/Our_projects-rugved--nikita.vercel.app-a371f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Our projects" /></a>
+  <a href="https://nikita-rugved.vercel.app"><img src="https://img.shields.io/badge/Our_projects-nikita--rugved.vercel.app-a371f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Our projects" /></a>
 </p>
 
 ## About me
@@ -77,7 +77,17 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       </p>
       <p><a href="https://resume-studio-flame.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://kitna-bacha.vercel.app">Kitna Bacha 🪙</a></h3>
+      <p>A money app for Indian students. Lock your monthly money once and get one number every morning: what you can safely spend today. It reads bank SMS and UPI screenshots, keeps an emergency fund aside, splits bills, tracks autopay and goal jars, and plays your month back as Money Wrapped. The Android app reads bank SMS by itself and adds a home-screen widget. Your data stays on your phone.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p><a href="https://kitna-bacha.vercel.app"><b>Live demo →</b></a> · <a href="https://github.com/Rugved3012/expense-tracker-08/releases/tag/android-latest">Android app</a> · <a href="https://github.com/Rugved3012/expense-tracker-08">Code</a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
+    </td>
   </tr>
 </table>
 
